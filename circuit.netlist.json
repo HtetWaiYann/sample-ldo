@@ -1,0 +1,192 @@
+{
+  "netlist": {
+    "components": [
+      {
+        "ref": "J1",
+        "value": "5V_IN",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+        "libSource": {
+          "lib": "Connector_Generic",
+          "part": "Conn_01x02"
+        }
+      },
+      {
+        "ref": "U1",
+        "value": "AMS1117-3.3",
+        "footprint": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+        "libSource": {
+          "lib": "Regulator_Linear",
+          "part": "AMS1117-3.3"
+        }
+      },
+      {
+        "ref": "C1",
+        "value": "10uF",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "libSource": {
+          "lib": "Device",
+          "part": "C"
+        }
+      },
+      {
+        "ref": "C2",
+        "value": "10uF",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "libSource": {
+          "lib": "Device",
+          "part": "C"
+        }
+      },
+      {
+        "ref": "R1",
+        "value": "330",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "libSource": {
+          "lib": "Device",
+          "part": "R"
+        }
+      },
+      {
+        "ref": "D1",
+        "value": "Green",
+        "footprint": "LED_SMD:LED_0805_2012Metric",
+        "libSource": {
+          "lib": "Device",
+          "part": "LED"
+        }
+      }
+    ],
+    "nets": [
+      {
+        "powerDriven": true,
+        "name": "+5V",
+        "nodes": [
+          {
+            "ref": "J1",
+            "pin": "1"
+          },
+          {
+            "ref": "U1",
+            "pin": "3"
+          },
+          {
+            "ref": "C1",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "powerDriven": true,
+        "name": "GND",
+        "nodes": [
+          {
+            "ref": "J1",
+            "pin": "2"
+          },
+          {
+            "ref": "U1",
+            "pin": "1"
+          },
+          {
+            "ref": "C1",
+            "pin": "2"
+          },
+          {
+            "ref": "C2",
+            "pin": "2"
+          },
+          {
+            "ref": "D1",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "+3V3",
+        "nodes": [
+          {
+            "ref": "U1",
+            "pin": "2"
+          },
+          {
+            "ref": "C2",
+            "pin": "1"
+          },
+          {
+            "ref": "R1",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "LED_A",
+        "nodes": [
+          {
+            "ref": "R1",
+            "pin": "2"
+          },
+          {
+            "ref": "D1",
+            "pin": "2"
+          }
+        ]
+      }
+    ],
+    "noConnects": []
+  },
+  "board": {
+    "widthMm": 32,
+    "heightMm": 20,
+    "copperLayers": 2,
+    "rules": {
+      "clearanceMm": 0.2,
+      "trackWidthMm": 0.5,
+      "viaDiameterMm": 0.8,
+      "viaDrillMm": 0.4
+    },
+    "placements": [
+      {
+        "ref": "J1",
+        "position": {
+          "x": 4,
+          "y": 10
+        }
+      },
+      {
+        "ref": "C1",
+        "position": {
+          "x": 10,
+          "y": 10
+        }
+      },
+      {
+        "ref": "U1",
+        "position": {
+          "x": 17,
+          "y": 10
+        }
+      },
+      {
+        "ref": "C2",
+        "position": {
+          "x": 24,
+          "y": 10
+        }
+      },
+      {
+        "ref": "R1",
+        "position": {
+          "x": 28,
+          "y": 6
+        }
+      },
+      {
+        "ref": "D1",
+        "position": {
+          "x": 28,
+          "y": 14
+        }
+      }
+    ]
+  }
+}
